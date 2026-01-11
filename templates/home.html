@@ -1,0 +1,16 @@
+{% extends 'master/base.html' %}
+{% block body %}
+
+{# <h2 style="text-align:center">Product Card</h2> #}
+{% for i in recipes %}
+<div class="card">
+  <img src="{{i.recipeImage}}" alt="Denim Jeans" style="width:100%">
+  <h1>{{i.name}}</h1>
+  <h4>{{i.category}}</h4>
+  <p class="price">${{i.price}}</p>
+  <p>{{i.description}}</p>
+  <p><button>Add to Cart</button></p>
+</div>
+{% endfor %}
+
+{% endblock body %}

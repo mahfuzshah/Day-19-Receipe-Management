@@ -1,0 +1,31 @@
+{% extends 'master/base.html' %}
+
+{% block body %}
+
+<h2>Order Ingredients</h2>
+
+<form action="" method="POST">
+    {% csrf_token %}
+  <label for="fname">Recipe Name</label>
+  <select id="fname" name="recipe">
+    <option value="">--Select Recipe--</option>
+    {% for i in  %}
+    <option value="canada">Canada</option>
+
+  </select>
+
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+  <label for="country">Country</label>
+  <select id="country" name="country">
+    <option value="australia">Australia</option>
+    <option value="canada">Canada</option>
+    <option value="usa">USA</option>
+  </select>
+  
+  <input type="submit" value="Submit">
+</form>
+
+
+{% endblock body %}
